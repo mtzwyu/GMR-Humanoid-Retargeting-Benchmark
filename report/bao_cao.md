@@ -108,9 +108,8 @@ Ba mức chốt trước (ngày 2026-11-20, trước khi đo):
 | `ms_per_frame_process` (ms) | **không nêu** | **17,349** (trung bình, n = 5; sd 0,369; CV 2,13 %; trung vị 17,272) |
 | `fps_out_process` (frame/s) | **không nêu** | **57,6** (suy ra `1000/17,349`) |
 | `realtime_factor_process` (lần) | **không nêu** (chỉ chữ "real time") | **1,92** (`(1000/17,349)/30`) |
-| V5 · T1 29dof · `_process` (ms) | **—** | **13,034** (trung vị, n = 5, CV 11,32 %) → 2,56 |
-| V5 · G1 · `_process` (ms) | **—** | **16,758** (trung bình, n = 3, CV 4,59 %) → 1,99 |
-| V5 · PM01 · `_process` (ms) | **—** | **34,975** (trung bình, n = 3, CV 3,01 %) → 0,95 |
+| `ms_per_frame_process` (ms) — V5, 3 robot | **không nêu** | G1 **16,758**; T1 **13,034**; PM01 **34,975** — thống kê, n, CV và `rtf` của từng robot ở §6.5 |
+
 | Success rate "Dance 5" sim2sim (%) | 51 (Bảng I, tr. 6) | **không đo** (ngoài phạm vi) |
 | `E_g-mpbpe` mean GMR (mm) | 104,1 (Bảng II, tr. 6) | **không đo** (ngoài phạm vi) |
 | Xuyên sàn PHC "Dance 1" (cm) | 60 (mục V-B, tr. 6) | **không đo** (ngoài phạm vi) |
