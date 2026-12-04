@@ -283,7 +283,7 @@ Mọi ngưỡng trong bảng trên là **do nhóm đặt trước**; bài báo k
 | `realtime_factor` | Kết luận |
 |---|---|
 | ≥ 1,00 | tái lập được |
-| 0,80 – 0,99 | tái lập một phần |
+| 0,80 ≤ `realtime_factor` < 1,00 | tái lập một phần |
 | < 0,80 | không tái lập được (phải thử máy thứ hai trước khi kết luận) |
 
 ### 6.4 Ngưỡng chất lượng: giữ một, rút một — theo **DEC-03**

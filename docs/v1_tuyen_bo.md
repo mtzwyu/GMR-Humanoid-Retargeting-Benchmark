@@ -205,7 +205,7 @@ Nếu sau này có người chạy lại bằng script mới, **định dạng �
 | `realtime_factor` (mean nếu CV ≤ 5 %, median nếu CV > 5 %; n = 5) | Kết luận |
 |---|---|
 | ≥ 1,00 | **Tái lập được** — GMR retarget nhanh ít nhất bằng tốc độ phát của dữ liệu nguồn trên CPU |
-| 0,80 – 0,99 | **Tái lập một phần** — gần real-time, phải nêu cấu hình CPU và đề xuất CPU mạnh hơn |
+| 0,80 ≤ `realtime_factor` < 1,00 | **Tái lập một phần** — gần real-time, phải nêu cấu hình CPU và đề xuất CPU mạnh hơn |
 | < 0,80 | **Không tái lập được** — phải thử thêm máy thứ hai trước khi kết luận; nếu vẫn < 0,80 thì kết luận "không tái lập trên CPU phổ thông", kèm phân tích nút thắt (2 stage IK × 10 vòng lặp) |
 
 Bảng trên định nghĩa cho `ms_per_frame` (số chính thức, lấy từ probe). **Giai đoạn 1 không có số này**, nên khi áp cho bản đo cũ thì: (a) đọc `realtime_factor` thành **`realtime_factor_process`**, và (b) dùng bảng bắc cầu `docs/dinh_nghia_phep_do.md` **§6.1** — `_process` ≤ 33,33 ms là **điều kiện đủ** để kết luận tái lập; nếu `_process` > 33,33 ms thì **chưa kết luận được** vì thiếu số Nhóm A (không được suy ra).

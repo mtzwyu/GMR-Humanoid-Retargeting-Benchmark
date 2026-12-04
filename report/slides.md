@@ -105,7 +105,7 @@ Khung trình bày theo `slides` skill (chiến lược *Case Study* + nhịp Dua
 
 - Câu chốt (rút gọn 2 dòng)
 - `ms_per_frame ≤ 33,33 ms` ⇔ `fps_out ≥ 30` ⇔ `realtime_factor ≥ 1,00`
-- Ba nhãn: ≥1,00 tái lập được · 0,80–0,99 một phần · <0,80 không
+- Ba nhãn: `≥ 1,00` tái lập được; `0,80 ≤ rtf < 1,00` một phần; `< 0,80` không
 
 **Lời:** "Ngưỡng chốt trước, không đổi sau khi thấy số."
 

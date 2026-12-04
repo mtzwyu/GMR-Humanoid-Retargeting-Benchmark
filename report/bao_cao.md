@@ -92,7 +92,13 @@ Vì paper không có số tốc độ, nhóm cân nhắc: **A** chỉ đo real-t
 | `process` > 33,33 **và** `ms_per_frame` > 33,33 | Không tái lập được (phải thử máy thứ hai) |
 | `process` > 33,33, **không có** `ms_per_frame` | **Chưa kết luận được** — không được suy ra |
 
-Ba mức chốt trước: `realtime_factor` ≥ 1,00 tái lập được · 0,80–0,99 một phần · < 0,80 không.
+Ba mức chốt trước (ngày 2026-11-20, trước khi đo):
+
+| `realtime_factor` | Nhãn về tốc độ |
+|---|---|
+| ≥ 1,00 | **tái lập được** |
+| 0,80 ≤ `realtime_factor` < 1,00 | **tái lập một phần** |
+| < 0,80 | **không tái lập được** |
 
 ### 2.4 Bảng hai cột
 
