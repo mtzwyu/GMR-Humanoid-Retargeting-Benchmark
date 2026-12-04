@@ -257,8 +257,8 @@ Input cố định `walk1_subject1.bvh` → `unitree_g1`; baseline là lần ch�
 |---|---|---|---|
 | N1 | Nhiễu khớp | σ ∈ {0,5; 1; 2; 5} độ | Cộng Gaussian vào mọi kênh rotation BVH |
 | N2 | Trễ điều khiển | k ∈ {1; 2; 3; 5} frame | Dịch chuỗi frame đi k |
-| N3 | Mất frame | p = 1 · 5 · 10 % | Bỏ ngẫu nhiên p %, nội suy tuyến tính |
-| N4 | Lệch tỉ lệ người | ±10 · ±20 % | Scale chiều cao người |
+| N3 | Mất frame | p ∈ {1; 5; 10} % | Bỏ ngẫu nhiên p %, nội suy tuyến tính |
+| N4 | Lệch tỉ lệ người | s ∈ {−20; −10; +10; +20} % | Scale chiều cao người |
 
 Mỗi mức chạy **1 lần** vì đo **độ lệch có hệ thống**, không đo thời gian — **không** vi phạm hợp đồng 1+3. Năm chỉ số: `dq_mean` (°), `dq_max` (°), `dr_rmse` (mm), `pct_frames_gt5deg` (%), `still_converges` (0/1). Trước khi chạy, driver được kiểm chứng: chạy lại bản sạch cho `|Δq| = 0,0000°`, `dr_rmse = 0,000 mm` so với baseline.
 
